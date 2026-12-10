@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+audit/state.db
+audit/audit.jsonl
+audit/*.db
+audit/*.jsonl
+*.db-wal
+*.db-shm
+/tmp/eval_*.db
+/tmp/eval_*.jsonl
